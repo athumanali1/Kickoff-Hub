@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "Kickoff Hub",
+  "short_name": "Kickoff Hub",
+  "description": "Set up tournaments, manage fixtures, track results, and bring spectators together.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f2",
+  "theme_color": "#155a40",
+  "icons": [
+    {
+      "src": "/icons/kickoff-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/kickoff-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/kickoff-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
